@@ -1,0 +1,14 @@
+node_modules/
+.runtime/
+.env*
+*.log
+*.wav
+*.pcm
+*.onnx
+*.key
+*.pem
+.DS_Store
+
+stock-codes*.txt
+
+/local-models/
